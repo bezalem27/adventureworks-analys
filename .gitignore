@@ -1,0 +1,26 @@
+# Lokal Python-miljö och Jupyter
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Lokala inställningar och hemligheter
+.vscode/
+.env
+.env.*
+!.env.example
+
+# SQL Server och lokala säkerhetskopior
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.trn
+
+# Behåll granskningskopian lokalt
+/notebooks/forsaljningsanalys_granskad.ipynb
+
+# Operativsystem
+.DS_Store
+Thumbs.db
+desktop.ini

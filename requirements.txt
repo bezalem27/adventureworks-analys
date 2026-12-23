@@ -1,0 +1,6 @@
+pandas==3.1.2
+matplotlib==3.11.2
+SQLAlchemy==2.1.10
+pyodbc==5.5.0
+ipykernel==7.4.0
+notebook==7.7.0
